@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "01-Algorithms-and-Data-Structures/01-Recursion-and-Divide-and-Conquer/examples"
+    ],
+    "java.project.outputPath": "bin",
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

@@ -1,0 +1,7 @@
+# Java compiled files
+*.class
+bin/
+
+# VS Code personal files
+.vscode/*
+!.vscode/settings.json
