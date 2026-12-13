@@ -1,7 +1,16 @@
+
 {
     "java.project.sourcePaths": [
         "01-Algorithms-and-Data-Structures/01-Recursion-and-Divide-and-Conquer/examples"
     ],
     "java.project.outputPath": "bin",
-    "java.configuration.updateBuildConfiguration": "automatic"
+    "java.project.referencedLibraries": [],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.10002-hotspot",
+            "default": true
+        }
+    ]
 }
